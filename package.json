@@ -1,0 +1,40 @@
+{
+  "name": "melddeck",
+  "version": "2.10.0",
+  "description": "Two-deck DJ practice instrument for learning to mix by ear.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "postinstall": "electron-rebuild -f -w better-sqlite3",
+    "dist": "electron-builder --mac dir",
+    "share": "node tool/build-share.js"
+  },
+  "build": {
+    "appId": "com.example.melddeck",
+    "productName": "melddeck",
+    "files": [
+      "main.js",
+      "preload.js",
+      "catalog.js",
+      "renderer/**"
+    ],
+    "mac": {
+      "category": "public.app-category.music",
+      "icon": "build/icon.icns"
+    }
+  },
+  "devDependencies": {
+    "@electron/rebuild": "^4.2.0",
+    "electron": "^44.0.0",
+    "electron-builder": "^26.15.3"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.11.1": true,
+    "electron@44.0.0": true
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "rubberband-wasm": "^3.3.0"
+  }
+}
