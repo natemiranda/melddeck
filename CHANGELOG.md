@@ -11,7 +11,7 @@ as embedded wasm. the library, goes-with, and surprise-me panels stay with the d
 
 ## v2.9
 melddeck.app (electron milestone 6 — the port is complete). electron-builder packages the deck
-into a double-clickable mac app with a shyboy blob icon rendered by the deck's own canvas.
+into a double-clickable mac app with a blob icon rendered by the deck's own canvas.
 unsigned — built locally, personal use.
 
 ## v2.8
